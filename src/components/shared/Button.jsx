@@ -1,12 +1,13 @@
-import SelectField from "./SelectField";
+import SelectField from "../transactions/SelectRecur";
 
-function Button({ textContent, className, onClick }) {
+function Button({ children, textContent, className, onClick }) {
   return (
     <button
       onClick={onClick}
-      className={`${className} rounded-sm cursor-pointer`}
+      className={`${className} rounded-sm cursor-pointer flex items-center gap-2`}
     >
       {textContent}
+      {children}
     </button>
   );
 }
